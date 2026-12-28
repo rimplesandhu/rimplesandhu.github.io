@@ -29,14 +29,15 @@ latest_posts:
   enabled: false
 ---
 
-I am a Staff Scientist in the Computational Science Center at the [National Laboratory of the Rockies (NLR)](https://www.nlr.gov), Golden, CO. My work sits at the intersection of **scientific machine learning**, **Bayesian inference**, and **applied mathematics**, with applications spanning renewable energy systems, wildlife ecology, and intelligent transportation.
+I am a Staff Scientist in the Computational Science Center at the [National Laboratory of the Rockies (NLR)](https://www.nlr.gov), Golden, CO. I work on **scientific machine learning**, with applications in renewable energy, wildlife ecology, and intelligent transportation.
+
+Lately I've been drawn to **energy-efficient computing**: reservoir computing, biological computing, and other brain-inspired approaches that do more with less, both computationally and data-wise.
 
 ### Research interests
 
-- **Probabilistic ML and AI for science**: data-efficient learning methods that quantify uncertainty and incorporate physical constraints
-- **Energy-efficient computing**: reservoir computing, dimensionality reduction, and sparse learning as low-power alternatives to conventional deep learning
-- **Decision-making under uncertainty**: Bayesian methods, control theory, active inference, and biological computing paradigms
-- **Uncertainty quantification**: inverse problems, Kalman filtering, Bayesian model selection, and global sensitivity analysis
+- **Scientific machine learning**: physics-informed and probabilistic methods that learn from limited data
+- **Energy-efficient computing**: reservoir computing, biological computing, dimensionality reduction, and sparse learning
+- **Uncertainty quantification and decision-making**: Bayesian inverse problems, Kalman filtering, model selection, sensitivity analysis, and active inference
 
 <h2 id="news"><a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a></h2>
 
