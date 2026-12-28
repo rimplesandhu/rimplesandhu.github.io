@@ -283,6 +283,47 @@
     var section = new URLSearchParams(window.location.search).get('s');
     if (section) { window.addEventListener('load', function () { go(section); }); }
   });
+</script> <script>
+  // Highlight the tab of the section currently on screen.
+  document.addEventListener('DOMContentLoaded', function () {
+    var ids = ['employment', 'education', 'publications', 'talks', 'media'];
+    var clicked = null;
+    function tab(id) {
+      var link = document.querySelector(id ? '#navbar a.nav-link[href$="/' + id + '/"]' : '#navbar a.nav-link[href="/"]');
+      return link ? link.parentElement : null;
+    }
+    function current() {
+      if (clicked) { return clicked; }
+      var found = '';
+      ids.forEach(function (id) {
+        var heading = document.getElementById(id);
+        if (heading && heading.getBoundingClientRect().top <= window.innerHeight * 0.35) { found = id; }
+      });
+      // The last section may be too short to reach the top of the screen.
+      if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) { found = ids[ids.length - 1]; }
+      return found;
+    }
+    function update() {
+      var active = tab(current());
+      document.querySelectorAll('#navbar .navbar-nav li.nav-item').forEach(function (item) {
+        item.classList.toggle('active', item === active);
+      });
+    }
+    // A clicked tab stays highlighted until the reader scrolls on their own.
+    ids.forEach(function (id) {
+      var item = tab(id);
+      if (item) { item.addEventListener('click', function () { clicked = id; update(); }); }
+    });
+    ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (type) {
+      window.addEventListener(type, function (event) {
+        if (!event.target.closest || !event.target.closest('#navbar')) { clicked = null; }
+      }, { passive: true });
+    });
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    window.addEventListener('load', update);
+    update();
+  });
 </script> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Rimple Sandhu. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
