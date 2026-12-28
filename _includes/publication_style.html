@@ -10,6 +10,8 @@
   .publications ol.bibliography li .links a.btn { margin-top: 0; margin-bottom: 0; padding: 0 0.45rem; }
   .publications ol.bibliography li abbr.badge { background-color: rgba(128, 128, 128, 0.18) !important; color: var(--global-text-color) !important; font-weight: 500; }
   .publications ol.bibliography li abbr.badge a { color: inherit !important; }
+  /* let each entry use the full width beside its venue label */
+  @media (min-width: 576px) { .publications ol.bibliography li .col-sm-8 { flex: 0 0 83.3333%; max-width: 83.3333%; } }
 </style>
 <style>
   .publications .author button.more-names { background: none; border: 0; border-bottom: 1px dashed; padding: 0; color: inherit; font: inherit; cursor: pointer; }
