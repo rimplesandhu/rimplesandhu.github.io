@@ -1,7 +1,10 @@
 ### Ph.D., Civil Engineering, Carleton University, Ottawa, Canada (2019)
 
 - **Thesis:** *Model Comparison and Sparse Learning of Nonlinear Physics-Based Models Using Bayesian Inference* [[read thesis](https://doi.org/10.22215/etd/2020-13941)]
-- **Supervisors:** Prof. Abhijit Sarkar (Carleton University), Prof. Dominique Poirel (Royal Military College of Canada), Prof. Chris Pettit (U.S. Naval Academy)
+- **Supervisors:**
+  - [Prof. Abhijit Sarkar](https://carleton.ca/cee/people/abhijit-sarkar/) (Carleton University)
+  - [Prof. Dominique Poirel](https://carleton.ca/cee/people/dominique-c-m-poirel/) (Royal Military College of Canada)
+  - [Prof. Chris Pettit](https://carleton.ca/cee/people/chris-l-pettit/) (U.S. Naval Academy)
 - **Awards and scholarships:**
   - Senate Medal, for outstanding thesis and publication record, Carleton University, 2020
   - Ontario Graduate Scholarship (2016-2019)
