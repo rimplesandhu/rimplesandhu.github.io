@@ -42,6 +42,10 @@ I am a Research Scientist in the Computational Science Center at the [National L
 
 {% include news.liquid %}
 
+<h2 id="employment">employment</h2>
+
+{% include employment.md %}
+
 <h2 id="education">education</h2>
 
 {% include education.md %}

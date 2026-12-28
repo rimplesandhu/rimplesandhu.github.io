@@ -4,7 +4,7 @@ title: talks
 permalink: /talks/
 description: Talks and presentations, newest first.
 nav: true
-nav_order: 4
+nav_order: 5
 ---
 
 {% include section_redirect.html anchor="talks" %}

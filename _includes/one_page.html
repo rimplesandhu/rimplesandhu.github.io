@@ -1,5 +1,5 @@
 <style>
-  h2#news, h2#education, h2#publications, h2#talks {
+  h2#news, h2#employment, h2#education, h2#publications, h2#talks {
     scroll-margin-top: 4.5rem;
     margin-top: 2rem;
     padding-bottom: 0.3rem;
@@ -7,7 +7,7 @@
     color: var(--global-theme-color);
     font-weight: 600;
   }
-  h2#education ~ h3 { font-size: 1.1rem; font-weight: 700; margin-top: 1.1rem; margin-bottom: 0.3rem; }
+  h2#employment ~ h3 { font-size: 1.1rem; font-weight: 700; margin-top: 1.1rem; margin-bottom: 0.3rem; }
 </style>
 <script>
   document.addEventListener('DOMContentLoaded', function () {
@@ -15,7 +15,7 @@
       var target = document.getElementById(id);
       if (target) { target.scrollIntoView({ behavior: 'smooth' }); }
     }
-    ['publications', 'talks', 'education'].forEach(function (id) {
+    ['employment', 'education', 'publications', 'talks'].forEach(function (id) {
       document.querySelectorAll('nav a[href$="/' + id + '/"]').forEach(function (link) {
         link.addEventListener('click', function (event) {
           event.preventDefault();
