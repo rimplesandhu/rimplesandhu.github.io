@@ -20,3 +20,5 @@ The site uses the al-folio Jekyll template on GitHub Pages. A GitHub Action buil
 - Google Scholar blocks automated access; use OSTI, DOI, arXiv and ORCID (0000-0003-4415-7694).
 
 The site is one page: the home page holds news, publications, talks and education, and the top tabs scroll to them. The files in `_pages/` for those three only redirect there.
+
+Positions are listed in `_includes/employment.md`.
