@@ -16,7 +16,7 @@ profile:
     <a href="https://github.com/rimplesandhu"><i class="fa-brands fa-github"></i> GitHub</a>
     <a href="https://www.linkedin.com/in/rimplesandhu"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
     <a href="https://research-hub.nlr.gov/en/persons/rimple-sandhu/"><i class="fa-solid fa-building-columns"></i> NLR profile</a>
-    <a href="/assets/pdf/cv.pdf"><i class="ai ai-cv"></i> CV</a>
+    <a href="/assets/pdf/cv.pdf" download="Rimple_Sandhu_CV.pdf"><i class="ai ai-cv"></i> Download CV</a>
     </div>
 selected_papers: false
 social: false
@@ -42,9 +42,13 @@ I am a Research Scientist in the Computational Science Center at the [National L
 
 {% include news.liquid %}
 
-<h2 id="publications"><a href="{{ '/publications/' | relative_url }}" style="color: inherit">publications</a></h2>
+<h2 id="publications">publications</h2>
+
+Full list also on [Google Scholar](https://scholar.google.ca/citations?user=BqcSYUYAAAAJ&hl=en).
 
 {% include publication_style.html %}
+
+{% include bib_search.liquid %}
 
 <div class="publications">
 
@@ -52,6 +56,12 @@ I am a Research Scientist in the Computational Science Center at the [National L
 
 </div>
 
-<h2 id="talks"><a href="{{ '/talks/' | relative_url }}" style="color: inherit">talks</a></h2>
+<h2 id="talks">talks</h2>
 
 {% include talks.md %}
+
+<h2 id="education">education</h2>
+
+{% include education.md %}
+
+{% include one_page.html %}

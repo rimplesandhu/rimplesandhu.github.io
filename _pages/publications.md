@@ -7,14 +7,4 @@ nav: true
 nav_order: 2
 ---
 
-Full list also on [Google Scholar](https://scholar.google.ca/citations?user=BqcSYUYAAAAJ&hl=en).
-
-{% include bib_search.liquid %}
-
-{% include publication_style.html %}
-
-<div class="publications">
-
-{% bibliography %}
-
-</div>
+{% include section_redirect.html anchor="publications" %}

@@ -7,4 +7,4 @@ nav: true
 nav_order: 4
 ---
 
-{% include talks.md %}
+{% include section_redirect.html anchor="talks" %}

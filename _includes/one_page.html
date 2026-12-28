@@ -1,0 +1,13 @@
+<style>
+  html { scroll-behavior: smooth; }
+  h2#publications, h2#talks, h2#education { scroll-margin-top: 4.5rem; }
+</style>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    ['publications', 'talks', 'education'].forEach(function (id) {
+      document.querySelectorAll('nav a[href$="/' + id + '/"]').forEach(function (link) {
+        link.setAttribute('href', '#' + id);
+      });
+    });
+  });
+</script>
