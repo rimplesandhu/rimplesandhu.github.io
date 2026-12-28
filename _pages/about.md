@@ -35,9 +35,9 @@ Lately I've been drawn to **energy-efficient computing**: reservoir computing, b
 
 ### Research interests
 
-- **Scientific machine learning**: physics-informed and probabilistic methods that learn from limited data
+- **Scientific machine learning**: physics-informed, probabilistic, and invertible ML that learns from limited data
 - **Energy-efficient computing**: reservoir computing, biological computing, dimensionality reduction, and sparse learning
-- **Uncertainty quantification and decision-making**: Bayesian inverse problems, Kalman filtering, model selection, sensitivity analysis, and active inference
+- **Decision-making under uncertainty**: Bayesian methods, active inference, model predictive control, and cybergenetics
 
 <h2 id="news"><a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a></h2>
 
