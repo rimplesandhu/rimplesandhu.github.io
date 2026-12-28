@@ -17,7 +17,7 @@
       var target = document.getElementById(id);
       if (target) { target.scrollIntoView({ behavior: 'smooth' }); }
     }
-    ['employment', 'education', 'publications', 'talks', 'media'].forEach(function (id) {
+    ['employment', 'education', 'media', 'publications', 'talks'].forEach(function (id) {
       document.querySelectorAll('nav a[href$="/' + id + '/"]').forEach(function (link) {
         link.addEventListener('click', function (event) {
           event.preventDefault();
@@ -34,7 +34,7 @@
 <script>
   // Highlight the tab of the section currently on screen.
   document.addEventListener('DOMContentLoaded', function () {
-    var ids = ['employment', 'education', 'publications', 'talks', 'media'];
+    var ids = ['employment', 'education', 'media', 'publications', 'talks'];
     var clicked = null;
     function tab(id) {
       var link = document.querySelector(id ? '#navbar a.nav-link[href$="/' + id + '/"]' : '#navbar a.nav-link[href="/"]');
