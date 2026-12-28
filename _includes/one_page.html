@@ -1,5 +1,5 @@
 <style>
-  h2#news, h2#employment, h2#education, h2#publications, h2#talks {
+  h2#news, h2#employment, h2#education, h2#publications, h2#talks, h2#media {
     scroll-margin-top: 4.5rem;
     margin-top: 3.5rem;
     padding-bottom: 0.3rem;
@@ -17,7 +17,7 @@
       var target = document.getElementById(id);
       if (target) { target.scrollIntoView({ behavior: 'smooth' }); }
     }
-    ['employment', 'education', 'publications', 'talks'].forEach(function (id) {
+    ['employment', 'education', 'publications', 'talks', 'media'].forEach(function (id) {
       document.querySelectorAll('nav a[href$="/' + id + '/"]').forEach(function (link) {
         link.addEventListener('click', function (event) {
           event.preventDefault();

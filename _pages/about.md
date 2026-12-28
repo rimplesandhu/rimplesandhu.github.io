@@ -68,4 +68,8 @@ Full list also on [Google Scholar](https://scholar.google.ca/citations?user=BqcS
 
 {% include talks.md %}
 
+<h2 id="media">media coverage</h2>
+
+{% include media.md %}
+
 {% include one_page.html %}
