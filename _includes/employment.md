@@ -2,6 +2,9 @@
 
 Data Analysis and Visualization Group, Computational Science Center
 
+- President's Award, for one-time exceptional staff achievement (2023)
+- Leadership Choice Publication Award, for publishing a high-quality journal paper (2023)
+
 ### Postdoctoral Researcher, National Laboratory of the Rockies (NLR), Golden, CO, USA (2020-2022)
 
 Wind Energy Science Group, National Wind Technology Center
@@ -9,6 +12,8 @@ Wind Energy Science Group, National Wind Technology Center
 ### Visiting Research Scholar, National Research Council, Ottawa, Canada (2018-2020)
 
 Aerospace Research Center, joint appointment with the Royal Military College of Canada
+
+- Outstanding Singular Achievement, for successful conclusion of a research project (2019)
 
 ### Contract Instructor, Carleton University, Ottawa, Canada (2017-2018)
 

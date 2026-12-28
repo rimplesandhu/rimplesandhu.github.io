@@ -4,7 +4,7 @@
 
 - **Automatic Calibration of Infrastructure Sensors**: IEEE 27th International Conference on Intelligent Transportation Systems (ITSC 2024), September 2024, Edmonton, AB, Canada
 
-- **Inverse UQ: Introduction, Case Study, Bayesian Inference, and Application to Wake Modeling**: IEA Wind Task 44 Work Package 2 Meeting, June 2024, Virtual
+- **Inverse UQ: Introduction, Case Study, Bayesian Inference, and Application to Wake Modeling**: IEA Wind Task 44 Work Package 2 Meeting, June 2024, Virtual [[video](https://www.youtube.com/watch?v=Z8cYqwXnDl8)]
 
 - **Decoding Golden Eagle Movement Behavior from High-Resolution, Variable-Rate Telemetry Data Through Bayesian Filtering**: 14th Wind Wildlife Research Meeting, November 2022, Kansas City, MO [[poster](https://www.osti.gov/servlets/purl/1906197)]
 
