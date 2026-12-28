@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Research Scientist in the Computational Science Center at the [National Laboratory of the Rockies (NLR)](https://www.nrel.gov), Golden, CO. My work sits at the intersection of **scientific machine learning**, **Bayesian inference**, and **applied mathematics**, with applications spanning renewable energy systems, wildlife ecology, and intelligent transportation.
+I am a Research Scientist in the Computational Science Center at the [National Laboratory of the Rockies (NLR)](https://www.nlr.gov), Golden, CO. My work sits at the intersection of **scientific machine learning**, **Bayesian inference**, and **applied mathematics**, with applications spanning renewable energy systems, wildlife ecology, and intelligent transportation.
 
 ## Research Interests
 
@@ -31,6 +31,6 @@ I hold a Master of Applied Science in Civil Engineering from Carleton University
 - **2025** — Paper published in *IEEE Data Descriptions*: multi-sensor object tracking dataset from roadside infrastructure sensors
 - **2024** — Presented at [IEEE ITSC 2024](https://ieee-itsc.org/2024/) (Edmonton, AB) on automatic calibration of infrastructure sensors
 - **2023** — Received NLR **President's Award** and **Leadership Choice Publication Award**
-- **2022** — Stochastic agent-based model for raptor movement published in *Ecological Modelling*; work featured in [NLR news](https://www.nrel.gov)
+- **2022** — Stochastic agent-based model for raptor movement published in *Ecological Modelling*; work featured in [NLR news](https://www.nlr.gov/news/)
 - **2021** — Released open-source [Stochastic Soaring Raptor Simulator (SSRS)](https://doi.org/10.11578/DC.20210903.2) through U.S. DOE EERE
 
