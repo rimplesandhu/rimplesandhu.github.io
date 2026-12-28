@@ -6,9 +6,9 @@ The site uses the al-folio Jekyll template on GitHub Pages. A GitHub Action buil
 |---|---|---|
 | Paper, preprint, conference paper, software or data | `_bibliography/papers.bib` | One BibTeX entry. Copy a nearby entry of the same type. Use `doi = {...}` (no URL), or `html`, `arxiv`, `pdf`. Authors as `Last, F. and Last, F.`. Entries group by `year` automatically. |
 | News item | `_news/YYYY-MM-DD_news.md` | Copy an existing file: front matter (`layout: post`, `date`, `inline: true`, `related_posts: false`) then one Markdown line. Keep only the past 12 months; delete older files. |
-| Talk | `_includes/talks.md` (shown on the home page and the Talks page) | `- **Title**: Venue, Month Year, City` at the top. |
+| Talk | `_includes/talks.md` | `- **Title**: Venue, Month Year, City` at the top. |
 | Bio, interests | `_pages/about.md` | Body text under the front matter. |
-| Education | `_pages/education.md` | Markdown. |
+| Education | `_includes/education.md` | Markdown. |
 | CV | `assets/pdf/cv.pdf` | Replace the PDF, same name. |
 | Links (Scholar, ORCID, GitHub, LinkedIn, email) | `_data/socials.yml` | |
 
@@ -18,3 +18,5 @@ The site uses the al-folio Jekyll template on GitHub Pages. A GitHub Action buil
 - Work on a branch, push it, show the diff, and merge to `master` only after the owner says yes.
 - After the merge, the Action takes about 2 to 4 minutes to rebuild. Check the live page.
 - Google Scholar blocks automated access; use OSTI, DOI, arXiv and ORCID (0000-0003-4415-7694).
+
+The site is one page: the home page holds news, publications, talks and education, and the top tabs scroll to them. The files in `_pages/` for those three only redirect there.
