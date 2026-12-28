@@ -1,4 +1,4 @@
-### Research Scientist, National Laboratory of the Rockies (NLR), Golden, CO, USA (2022-present)
+### Staff Scientist, National Laboratory of the Rockies (NLR), Golden, CO, USA (2022-present)
 
 Data Analysis and Visualization Group, Computational Science Center
 
@@ -9,7 +9,7 @@ Data Analysis and Visualization Group, Computational Science Center
 
 Wind Energy Science Group, National Wind Technology Center
 
-### Visiting Research Scholar, National Research Council, Ottawa, Canada (2018-2020)
+### Visiting Research Scholar, National Research Council, Ottawa, Canada (2017-2019)
 
 Aerospace Research Center, joint appointment with the Royal Military College of Canada
 
