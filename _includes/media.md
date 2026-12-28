@@ -1,3 +1,3 @@
 - [Driving Innovation in Traffic Optimization](https://carleton.ca/engineering-design/story/driving-innovation-an-engineers-journey-in-traffic-optimization/), by Ty Burke, Carleton University, September 2023
 - [Giving Vehicles a Safe Green Light: New Software Tool Helps Cars and Pedestrians Safely and Efficiently Share the Road](https://www.nlr.gov/news/detail/program/2022/giving-vehicles-a-safe-green-light), by Anya Breitenbach and Julia Thomas, NLR, June 2022
-- [NREL Tool Aims To Predict Interactions Between Soaring Eagles and Wind Turbines](https://www.nlr.gov/news/detail/program/2022/eagle-simulator-for-wind-energy), by Laura Carter, NLR, April 2022
+- [NLR Tool Aims To Predict Interactions Between Soaring Eagles and Wind Turbines](https://www.nlr.gov/news/detail/program/2022/eagle-simulator-for-wind-energy), by Laura Carter, NLR, April 2022
