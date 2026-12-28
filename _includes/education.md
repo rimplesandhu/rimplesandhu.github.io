@@ -16,6 +16,9 @@
 ### M.A.Sc., Civil Engineering, Carleton University, Ottawa, Canada (2012)
 
 - **Thesis:** *Bayesian model selection and parameter estimation for a nonlinear fluid-structure interaction problem* [[read thesis](https://doi.org/10.22215/etd/2013-06237)]
+- **Supervisors:**
+  - [Prof. Abhijit Sarkar](https://carleton.ca/cee/people/abhijit-sarkar/) (Carleton University)
+  - [Prof. Dominique Poirel](https://carleton.ca/cee/people/dominique-c-m-poirel/) (Royal Military College of Canada)
 - **Scholarships:** Civil Engineering Departmental Graduate Scholarship (2010-2012)
 
 ### B.Tech., Civil Engineering, Indian Institute of Technology Bombay, Mumbai, India (2010)
