@@ -1,13 +1,23 @@
 <style>
-  html { scroll-behavior: smooth; }
   h2#publications, h2#talks, h2#education { scroll-margin-top: 4.5rem; }
 </style>
 <script>
   document.addEventListener('DOMContentLoaded', function () {
+    function go(id) {
+      var target = document.getElementById(id);
+      if (target) { target.scrollIntoView({ behavior: 'smooth' }); }
+    }
     ['publications', 'talks', 'education'].forEach(function (id) {
       document.querySelectorAll('nav a[href$="/' + id + '/"]').forEach(function (link) {
-        link.setAttribute('href', '#' + id);
+        link.addEventListener('click', function (event) {
+          event.preventDefault();
+          var menu = document.querySelector('nav button[aria-expanded="true"]');
+          if (menu) { menu.click(); }
+          go(id);
+        });
       });
     });
+    var section = new URLSearchParams(window.location.search).get('s');
+    if (section) { window.addEventListener('load', function () { go(section); }); }
   });
 </script>
