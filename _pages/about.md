@@ -10,9 +10,17 @@ profile:
   image_circular: false
   more_info: >
     <p>Golden, CO, USA</p>
-
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.35rem 0.9rem;font-family:Roboto,sans-serif;font-size:0.9rem">
+    <a href="mailto:rimple.sandhu@nlr.gov"><i class="fa-solid fa-envelope"></i> Email</a>
+    <a href="https://scholar.google.ca/citations?user=BqcSYUYAAAAJ&hl=en"><i class="ai ai-google-scholar"></i> Scholar</a>
+    <a href="https://orcid.org/0000-0003-4415-7694"><i class="ai ai-orcid"></i> ORCID</a>
+    <a href="https://github.com/rimplesandhu"><i class="fa-brands fa-github"></i> GitHub</a>
+    <a href="https://www.linkedin.com/in/rimplesandhu"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+    <a href="https://research-hub.nlr.gov/en/persons/rimple-sandhu/"><i class="fa-solid fa-building-columns"></i> NLR profile</a>
+    <a href="/assets/pdf/cv.pdf"><i class="ai ai-cv"></i> CV</a>
+    </div>
 selected_papers: false
-social: true
+social: false
 
 announcements:
   enabled: true
