@@ -5,8 +5,8 @@ The site uses the al-folio Jekyll template on GitHub Pages. A GitHub Action buil
 | To add | File | Format |
 |---|---|---|
 | Paper, preprint, conference paper, software or data | `_bibliography/papers.bib` | One BibTeX entry. Copy a nearby entry of the same type. Use `doi = {...}` (no URL), or `html`, `arxiv`, `pdf`. Authors as `Last, F. and Last, F.`. Entries group by `year` automatically. |
-| News item | `_news/YYYY-MM-DD_news.md` | Copy an existing file: front matter (`layout: post`, `date`, `inline: true`, `related_posts: false`) then one Markdown line. Newest 6 show on the home page. |
-| Talk | `_pages/talks.md` | `- **Title**: Venue, Month Year, City` at the top. |
+| News item | `_news/YYYY-MM-DD_news.md` | Copy an existing file: front matter (`layout: post`, `date`, `inline: true`, `related_posts: false`) then one Markdown line. Keep only the past 12 months; delete older files. |
+| Talk | `_includes/talks.md` (shown on the home page and the Talks page) | `- **Title**: Venue, Month Year, City` at the top. |
 | Bio, interests | `_pages/about.md` | Body text under the front matter. |
 | Education | `_pages/education.md` | Markdown. |
 | CV | `assets/pdf/cv.pdf` | Replace the PDF, same name. |

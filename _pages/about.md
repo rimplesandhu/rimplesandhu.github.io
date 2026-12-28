@@ -9,7 +9,6 @@ profile:
   image: rimple.png
   image_circular: false
   more_info: >
-    <p>Golden, CO, USA</p>
     <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.35rem 0.9rem;font-family:Roboto,sans-serif;font-size:0.9rem">
     <a href="mailto:rimple.sandhu@nlr.gov"><i class="fa-solid fa-envelope"></i> Email</a>
     <a href="https://scholar.google.ca/citations?user=BqcSYUYAAAAJ&hl=en"><i class="ai ai-google-scholar"></i> Scholar</a>
@@ -23,9 +22,8 @@ selected_papers: false
 social: false
 
 announcements:
-  enabled: true
-  scrollable: true
-  limit: 10
+  enabled: false # news is placed in the page body below
+  scrollable: false
 
 latest_posts:
   enabled: false
@@ -39,3 +37,21 @@ I am a Research Scientist in the Computational Science Center at the [National L
 - **Energy-efficient computing**: reservoir computing, dimensionality reduction, and sparse learning as low-power alternatives to conventional deep learning
 - **Decision-making under uncertainty**: Bayesian methods, control theory, active inference, and biological computing paradigms
 - **Uncertainty quantification**: inverse problems, Kalman filtering, Bayesian model selection, and global sensitivity analysis
+
+<h2 id="news"><a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a></h2>
+
+{% include news.liquid %}
+
+<h2 id="publications"><a href="{{ '/publications/' | relative_url }}" style="color: inherit">publications</a></h2>
+
+{% include publication_style.html %}
+
+<div class="publications">
+
+{% bibliography %}
+
+</div>
+
+<h2 id="talks"><a href="{{ '/talks/' | relative_url }}" style="color: inherit">talks</a></h2>
+
+{% include talks.md %}
