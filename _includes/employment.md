@@ -10,6 +10,10 @@ Wind Energy Science Group, National Wind Technology Center
 
 Aerospace Research Center, joint appointment with the Royal Military College of Canada
 
+### Contract Instructor, Carleton University, Ottawa, Canada (2017-2018)
+
+Taught Mechanics of Solids I (Fall 2017) and Mechanics I (Winter 2018)
+
 ### Research Associate, Carleton University, Ottawa, Canada (2012-2014)
 
 Department of Civil and Environmental Engineering
