@@ -1,20 +1,21 @@
 # How to update this site (for Claude)
 
-The site is Jekyll (Academic Pages) on GitHub Pages. Each page is a plain Markdown file in `_pages/`. Edit, commit, push to `master`, and GitHub rebuilds in about a minute.
+The site uses the al-folio Jekyll template on GitHub Pages. A GitHub Action builds it and publishes the `gh-pages` branch; Pages is set to serve that branch. Content is plain files, so edits are small.
 
-| To add | File | Where / format |
+| To add | File | Format |
 |---|---|---|
-| Journal paper | `_pages/publications.md` | Top of `## Journal Articles`, newest first: `[YYYY] Authors (YYYY). [Title](https://doi.org/...). *Journal*, vol(issue), pages.` |
-| Preprint | `_pages/publications.md` | `## Preprints`, same format with the arXiv link |
-| Conference paper | `_pages/publications.md` | `## Conference Papers`, newest first |
-| Software / data | `_pages/publications.md` | `## Data & Software`, link the DOE Code or data DOI |
-| Talk | `_pages/talks.md` | `- **Title** — Venue, Month Year, City` at the top, newest first |
-| News item | `_pages/about.md` | Top of `## Recent News`: `- **YYYY** — text` |
-| Project | `_pages/projects.md` | Same style as the existing entries |
-| CV | `files/cv.pdf` | Replace the file |
+| Paper, preprint, conference paper, software or data | `_bibliography/papers.bib` | One BibTeX entry. Copy a nearby entry of the same type. Use `doi = {...}` (no URL), or `html`, `arxiv`, `pdf`. Authors as `Last, F. and Last, F.`. Add `selected = {true}` to show it on the home page. Entries group by `year` automatically. |
+| News item | `_news/YYYY-MM-DD_news.md` | Copy an existing file: front matter (`layout: post`, `date`, `inline: true`, `related_posts: false`) then one Markdown line. Newest 6 show on the home page. |
+| Talk | `_pages/talks.md` | `- **Title**: Venue, Month Year, City` at the top. |
+| Project | `_projects/N_project.md` | Copy an existing file; `importance` sets the order. |
+| Bio, interests | `_pages/about.md` | Body text under the front matter. |
+| Education | `_pages/education.md` | Markdown. |
+| CV | `assets/pdf/cv.pdf` | Replace the PDF, same name. |
+| Links (Scholar, ORCID, GitHub, LinkedIn, email) | `_data/socials.yml` | |
 
-Rules
-- Use a DOI link when one exists. For papers, get authors, title, volume and pages from the DOI, OSTI or arXiv record, never guess them.
-- Keep the front matter (`---` block at the top of each page) untouched. Save files as UTF-8 without BOM.
-- Mark unpublished work as "Accepted" or "Preprint" and update it when it appears.
-- Do not push to `master` without the owner's OK. Work on a branch and show the diff first.
+## Rules
+- Never guess authors, titles, venues or dates. Take them from the DOI, OSTI or arXiv record, or ask the owner.
+- Keep each file's front matter. Save as UTF-8 without BOM.
+- Work on a branch, push it, show the diff, and merge to `master` only after the owner says yes.
+- After the merge, the Action takes about 2 to 4 minutes to rebuild. Check the live page.
+- Google Scholar blocks automated access; use OSTI, DOI, arXiv and ORCID (0000-0003-4415-7694).
