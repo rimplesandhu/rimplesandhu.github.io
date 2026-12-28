@@ -20,6 +20,6 @@ The site uses the al-folio Jekyll template on GitHub Pages. A GitHub Action buil
 - After the merge, the Action takes about 2 to 4 minutes to rebuild. Check the live page.
 - Google Scholar blocks automated access; use OSTI, DOI, arXiv and ORCID (0000-0003-4415-7694).
 
-The site is one page: the home page holds news, employment, education, publications, talks and media coverage, and the top tabs scroll to them. The files in `_pages/` for those sections only redirect there.
+The site is one page: the home page holds news, employment, education, media coverage, publications and talks, and the top tabs scroll to them. The files in `_pages/` for those sections only redirect there.
 
 Positions are listed in `_includes/employment.md`.
