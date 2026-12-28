@@ -6,7 +6,7 @@ subtitle: Research Scientist, Computational Science Center, <a href='https://www
 
 profile:
   align: right
-  image: prof_pic.png
+  image: rimple.png
   image_circular: false
   more_info: >
     <p>Golden, CO, USA</p>
