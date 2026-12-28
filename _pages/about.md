@@ -16,7 +16,7 @@ profile:
     <a href="https://github.com/rimplesandhu"><i class="fa-brands fa-github"></i> GitHub</a>
     <a href="https://www.linkedin.com/in/rimplesandhu"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
     <a href="https://research-hub.nlr.gov/en/persons/rimple-sandhu/"><i class="fa-solid fa-building-columns"></i> NLR profile</a>
-    <a href="/assets/pdf/cv.pdf" download="Rimple_Sandhu_CV.pdf"><i class="ai ai-cv"></i> Download CV</a>
+    <a href="/assets/pdf/cv.pdf" target="_blank" rel="noopener"><i class="ai ai-cv"></i> View CV</a>
     </div>
 selected_papers: false
 social: false
