@@ -11,3 +11,22 @@
   .publications ol.bibliography li abbr.badge { background-color: rgba(128, 128, 128, 0.18) !important; color: var(--global-text-color) !important; font-weight: 500; }
   .publications ol.bibliography li abbr.badge a { color: inherit !important; }
 </style>
+<style>
+  .publications .author button.more-names { background: none; border: 0; border-bottom: 1px dashed; padding: 0; color: inherit; font: inherit; cursor: pointer; }
+</style>
+<script>
+  // Show every author up to 8. Longer lists show the first four (and always Sandhu), then "N more authors".
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.publications .author').forEach(function (el) {
+      var full = el.innerHTML.trim();
+      var names = full.split(/,\s*(?:and\s+)?|\s+and\s+/).filter(Boolean);
+      if (names.length <= 8) { return; }
+      var own = names.findIndex(function (n) { return n.indexOf('Sandhu') !== -1; });
+      var shown = names.slice(0, own === 4 ? 5 : 4);
+      if (own > 4) { shown.push('\u2026', names[own]); }
+      var hidden = names.length - shown.filter(function (n) { return n !== '\u2026'; }).length;
+      el.innerHTML = shown.join(', ') + ', and <button type="button" class="more-names">' + hidden + ' more authors</button>';
+      el.querySelector('button').addEventListener('click', function () { el.innerHTML = full; });
+    });
+  });
+</script>
