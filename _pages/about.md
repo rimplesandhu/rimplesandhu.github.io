@@ -42,6 +42,10 @@ I am a Research Scientist in the Computational Science Center at the [National L
 
 {% include news.liquid %}
 
+<h2 id="education">education</h2>
+
+{% include education.md %}
+
 <h2 id="publications">publications</h2>
 
 Full list also on [Google Scholar](https://scholar.google.ca/citations?user=BqcSYUYAAAAJ&hl=en).
@@ -59,9 +63,5 @@ Full list also on [Google Scholar](https://scholar.google.ca/citations?user=BqcS
 <h2 id="talks">talks</h2>
 
 {% include talks.md %}
-
-<h2 id="education">education</h2>
-
-{% include education.md %}
 
 {% include one_page.html %}
