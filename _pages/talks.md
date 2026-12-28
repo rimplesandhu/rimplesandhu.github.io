@@ -5,6 +5,10 @@ permalink: /talks/
 author_profile: true
 ---
 
+- **Automatic Calibration and Health Monitoring of Infrastructure Sensors** — ASCE International Conference on Transportation & Development (ICTD 2026), June–July 2026, Detroit, MI
+
+- **The Sensor Dilemma in Intelligent Transportation Systems** — ASCE International Conference on Transportation & Development (ICTD 2025), June 2025, Glendale, AZ
+
 - **Automatic Calibration of Infrastructure Sensors** — IEEE 27th International Conference on Intelligent Transportation Systems (ITSC 2024), September 2024, Edmonton, AB, Canada
 
 - **Inverse UQ: Introduction, Case Study, Bayesian Inference, and Application to Wake Modeling** — IEA Wind Task 44 Work Package 2 Meeting, June 2024, Virtual

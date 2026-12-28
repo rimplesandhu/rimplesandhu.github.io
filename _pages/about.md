@@ -24,7 +24,10 @@ I hold a Master of Applied Science in Civil Engineering from Carleton University
 
 ## Recent News
 
-- **2025** — Paper accepted in *Ecology and Evolution*: movement models for soaring bird flight using look-ahead environmental factors
+- **2026** — Paper published in *Ecology and Evolution*: movement models for soaring bird flight using look-ahead environmental factors
+- **2026** — Paper published in *PLoS ONE*: semi-analytical hierarchical Bayesian inference of nonlinear model structure, applied to compartmental models of infectious diseases
+- **2026** — Presented at [ASCE ICTD 2026](https://www.osti.gov/biblio/3650937) (Detroit, MI) on automatic calibration and health monitoring of infrastructure sensors
+- **2026** — Released IPC-Fusion, Hybrid-BPR, and FOILPOLARS software through DOE Code
 - **2025** — Paper published in *IEEE Data Descriptions*: multi-sensor object tracking dataset from roadside infrastructure sensors
 - **2024** — Presented at [IEEE ITSC 2024](https://ieee-itsc.org/2024/) (Edmonton, AB) on automatic calibration of infrastructure sensors
 - **2023** — Received NLR **President's Award** and **Leadership Choice Publication Award**
