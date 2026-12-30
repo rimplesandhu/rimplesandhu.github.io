@@ -364,6 +364,8 @@ scholar:
   details_link: Details
 
   query: "@*"
+  sort_by: sortdate
+  order: descending
   group_by: year
   group_order: descending
 
@@ -378,6 +380,7 @@ enable_publication_badges:
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords:
   [
+    sortdate,
     abbr,
     abstract,
     additional_info,

@@ -2,6 +2,7 @@
 ---
 
 @article{robinson2026semi,
+  sortdate = {2026-07},
   abstract = {A Bayesian computational framework for parsimonious inference in stochastic nonlinear dynamical systems is presented. This framework enables the concurrent estimation of system states, time-varying parameters, time-invariant parameters, and the optimal sparsity structure of the model parameters. Because differential equation-based models are often simplified mechanistic or phenomenological representations, robust inference from noisy measurement data requires explicit treatment of model error and uncertainty. Model error and time-varying parameters can be represented as random processes, enabling inference while making minimal assumptions about the underlying sources of discrepancy and variability. Adopting stochastic differential equation representations affords the model significant flexibility, but can also render it susceptible to overfitting during statistical inversion, where the inferred model may track noise rather than the underlying signal. To alleviate the effects of overfitting and to enable the discovery of the optimal sparse representation of the time-invariant parameters, a Bayesian sparse learning algorithm is embedded within the framework. This sparse learning framework adopts an approximate hierarchical Bayesian setting defined by a series of semi-analytical expressions. The model structure inference framework is validated using a stochastic compartmental model for tracking and forecasting active cases of an infectious disease. Compartmental models describe population-level infectious disease dynamics through interactions among population fractions grouped by disease state. Mathematically, such models consist of a system of coupled ordinary differential equations. This example adopts an expressive compartmental model that includes multiple possible interactions between disease states, motivated by early uncertainty surrounding COVID-19 reinfection dynamics and their implications for long-term epidemic forecasting. The sparse learning exercise permits the inference of a priori unknown epidemiological dynamics from simulated public health data, discovering the nested compartmental model that optimizes the trade-off between average data-fit and model complexity. It is shown that inducing sparsity among the model parameters eliminates redundant interactions between compartments, equivalently revealing the optimal coupling structure between differential equations.},
   pdf = {https://www.osti.gov/servlets/purl/3409790},
   additional_info = {, vol. 21, no. 7, art. no. e0350747},
@@ -18,6 +19,7 @@
 }
 
 @article{sandhu2026movement,
+  sortdate = {2026-03},
   abstract = {Advances in fine‐scale movement modeling of soaring birds can aid efforts to understand and resolve the impacts of anthropogenic activities on such birds. Soaring birds often rely on underlying terrain and low‐altitude updrafts to govern their flights at rotor‐swept altitudes (≤ 200 m above ground level), which puts them at risk of collision with wind turbines. We developed a data‐driven Markov model at 1‐s resolution that predicts the fine‐scale flight behavior of golden eagles ( Aquila chrysaetos ) as a function of ecological covariates at the current location as well as those within an eagle's line of sight. We only considered ecological covariates that are readily available in real‐time (ground elevation and wind conditions). Latent factors (age, sex, species, behavioral intent, migratory status) were intentionally left out of the model. We calibrated the model using golden eagle telemetry data collected in two different ecoregions of the United States. Given a starting location, the calibrated model simulates multiple stochastic 3D paths to produce a time‐explicit and spatially explicit risk map of turbine collisions. We discovered an empirical relation between the rate of change of heading and the orographic updraft conditions within an eagle's line of sight. Our model performed most effectively when predicting predominantly‐soaring flights at rotor‐swept altitudes during wind conditions in which turbines are likely to be operational. The calibrated model could be used in concert with automated eagle detection and turbine curtailment technologies. Specifically, once an eagle is detected by those systems, our model could then provide accurate predictions of turbines the eagle is likely to interact with in the near term.},
   pdf = {https://www.osti.gov/servlets/purl/3024207},
   code = {https://github.com/rimplesandhu/raptor-lookahead-movement-model},
@@ -36,6 +38,7 @@
 }
 
 @article{mir2025descriptor,
+  sortdate = {2025-08},
   abstract = {Traffic intersections are crucial and challenging nodes in transportation networks where multiple lanes of vehicles and pedestrians converge. Traffic accidents often occur at traffic intersections, including a large proportion of traffic fatalities and about one-half of all traffic injuries in the United States. Object detection data were collected in 2024 across three intersections in Colorado Springs, CO, USA, over the course of multiple days and various times to induce a heterogeneous mix of traffic conditions and behaviors. The purpose of the data collection exercises was to learn various attributes about infrastructure sensors and to build a repository of high resolution, object-level data that can be used for research and development (e.g., to develop multisensor data fusion algorithms). The Infrastructure Perception and Control: Multi-Sensor Object Tracking (IPC-MSOT) dataset was collected as part of the U.S. Department of Transportation’s Strengthening Mobility and Revolutionizing Transportation (SMART) project, where the city of Colorado Springs, CO, and the National Laboratory of the Rockies collaborated to collect object-level trajectory data from road users using multiple types of infrastructure sensors deployed at different intersections. This dataset allows for testing of late-stage sensor fusion algorithms and their ability to ingest multimodal sensor data, and it can be utilized by traffic engineers to design and evaluate trajectory-based signal control strategies.},
   pdf = {https://www.osti.gov/servlets/purl/2588444},
   additional_info = {, vol. 2, pp. 459–467},
@@ -51,6 +54,7 @@
 }
 
 @article{thedin2024three,
+  sortdate = {2024-03},
   abstract = {Background Spatially explicit simulation models of animal movements through the atmosphere necessarily require a representation of the spatial and temporal variation of atmospheric conditions. In particular, for movements of soaring birds that rely extensively on vertical updrafts to avoid flapping flight, accurate and reliable estimation of the vertical component of wind is critical. The interaction between wind and complex terrain shapes both the horizontal and vertical wind fields, highlighting the need to model the coupling between local terrain features and atmospheric conditions at scales relevant to animal movement. Methods In this work, we propose a new empirical model for estimating the orographic updraft field. The model is developed using computational fluid dynamics simulations of canonical atmospheric conditions over moderately complex terrain. To isolate buoyancy and thermal effects, and focus on terrain-induced effects, we use only simulations of a neutrally stratified atmosphere to develop the model. The model, which we name Engineering Vertical Velocity Estimator (EVVE), is simple to implement and is a function of the underlying terrain elevation map, the desired height above ground level (AGL), and wind conditions at a reference height (80 m). We validate the model with data from the Alaiz mountain (Spain) field campaign. Results Compared to observations, the proposed improved model estimates the updrafts at 120 m AGL with a mean error of 0.11 m/s ( $$sigma =0.28$$ σ = 0.28 m/s), compared to 0.85 m/s ( $$sigma =0.58$$ σ = 0.58 m/s) for its baseline. For typical land-based wind turbine hub heights of 80 m AGL, the proposed model has a mean error of 0.04 m/s ( $$sigma =0.25$$ σ = 0.25 m/s), compared to baseline 0.54 m/s ( $$sigma =0.45$$ σ = 0.45 m/s) estimations. We illustrate an application of the model in movement ecology by comparing simulated tracks and presence maps of golden eagles ( Aquila chrysaetos ) moving across two distinct landscapes. The tracks and presence maps are obtained using a simple heuristic-based movement model, with the updraft field given by the proposed model and a wind vector-based estimation approach that is currently in wide use in movement ecology studies of raptors and other soaring birds. Conclusions We highlight that movement model results can be sensitive to the underlying orographic updraft model, especially in studies of fine-scale movements in regions of complex topography. We suggest adopting the proposed model rather than the wind vector estimation method for studies of soaring bird movements.},
   pdf = {https://movementecologyjournal.biomedcentral.com/counter/pdf/10.1186/s40462-024-00457-x.pdf},
   additional_info = {, vol. 12, art. no. 25},
@@ -66,6 +70,7 @@
 }
 
 @article{sandhu2023encoding,
+  sortdate = {2024-01},
   abstract = {This article investigates the applicability of a recently proposed, nonlinear sparse Bayesian learning (NSBL) algorithm to identify and estimate the complex aerodynamics of limit cycle oscillations. NSBL provides a semi-analytical framework for determining the data-optimal sparse model nested within a (potentially) over-parameterized model. This is particularly relevant to nonlinear dynamical systems where modelling approaches involve the use of physics-based and data-driven components. In such cases, the data-driven components, where analytical descriptions of the physical processes are not readily available, are often prone to overfitting, meaning that the empirical aspects of these models will often involve the calibration of an unnecessarily large number of parameters. While an overparameterized model may fit the observed data well, such models may be inadequate for making predictions in regimes that are different from those wherein the data were recorded. In view of this, it is desirable to not only calibrate the model parameters, but also identify the optimal compromise between data fit and model complexity. In this article, we exhibit the optimal model discovery for an aeroelastic system wherein the structural dynamics are well-known and described by a differential equation model, coupled with a semi-empirical aerodynamic model for laminar separation flutter, resulting in low-amplitude limit cycle oscillations (LCO). To illustrate the performance of the algorithm, in this article, we use synthetic data and demonstrate the ability of the algorithm to correctly rediscover the optimal model and model parameters, given a known data-generating model. The synthetic data are generated from a forward simulation of a known differential equation model with parameters selected so as to mimic the dynamics observed in wind-tunnel experiments. Subsequently, we demonstrate the performance of the algorithm for model selection using noisy LCO data from wind tunnel experiments. As there is no ground truth available for the experimental data case, we provide a comparison between NSBL and Bayesian model selection to validate the results, and demonstrate the use of NSBL as an efficient alternative to traditional methods.},
   pdf = {https://www.osti.gov/servlets/purl/1986500},
   volume = {569},
@@ -82,6 +87,7 @@
 }
 
 @article{sandhu2022stochastic,
+  sortdate = {2022-04},
   abstract = {Rapid expansion of wind energy development across the world has highlighted the need to better understand turbine-caused avian mortality. The risk to golden eagles ( Aquila chrysaetos ) is of particular concern due to their small population size and conservation status. Golden eagles subsidize their ﬂight in part by soaring in orographic updrafts, which can place them in conﬂict with wind turbines utilizing the same low-altitude wind resource. Understanding the behavior of soaring raptors in varying atmospheric conditions can therefore be relevant to predicting and mitigating their risk of collision. We present a predictive movement model that simulates individual paths of golden eagles during directional ﬂight (such as migration) that is subsidized by orographic updraft. We modeled eagles in a 50-km by 50-km study area in Wyoming containing three wind power plants with documented golden eagle collisions with turbines. The movement model is applicable to any region where ground elevation is known at turbine scale ( < 50-m) and wind conditions are known at facility scale ( < 3-km). For a given set of atmospheric conditions, the model simulates movements of thousands of orographic soaring eagles to produce a density map quantifying the relative probability of eagle presence. We validated the simulated tracks with GPS telemetry data showing four directional tracks made by golden eagles transiting through the area in 2019 and 2020. For each eagle track, validation was performed using the ratio of the model-simulated eagle presence likelihood with uniform eagle presence and the presence computed using directed random-walk movements. We found that the predictive performance of the model was signiﬁcantly better (likelihood ratio > 1) for low-altitude movements than high-altitude movements that can involve thermal-soaring. We employed the model to produce seasonal presence maps for migrating golden eagles. We found signiﬁcant turbine-level variations in eagle presence between northerly and southerly migration routes through the study area. Overall, the proposed model oﬀers a generalizable, probabilistic, and predictive tool to assist wind energy developers, ecologists, wildlife managers, and industry consultants in estimating the potential for conﬂict between soaring birds and wind turbines, thereby reducing the need for site-speciﬁc data on golden eagle movements.},
   pdf = {https://www.osti.gov/servlets/purl/1845670},
   code = {https://github.com/NatLabRockies/SSRS},
@@ -99,6 +105,7 @@
 }
 
 @article{robinson2022comprehensive,
+  sortdate = {2022-03},
   abstract = {Introduction The complex dynamics of the coronavirus disease 2019 (COVID-19) pandemic has made obtaining reliable long-term forecasts of the disease progression difficult. Simple mechanistic models with deterministic parameters are useful for short-term predictions but have ultimately been unsuccessful in extrapolating the trajectory of the pandemic because of unmodelled dynamics and the unrealistic level of certainty that is assumed in the predictions. Methods and analysis We propose a 22-compartment epidemiological model that includes compartments not previously considered concurrently, to account for the effects of vaccination, asymptomatic individuals, inadequate access to hospital care, post-acute COVID-19 and recovery with long-term health complications. Additionally, new connections between compartments introduce new dynamics to the system and provide a framework to study the sensitivity of model outputs to several concurrent effects, including temporary immunity, vaccination rate and vaccine effectiveness. Subject to data availability for a given region, we discuss a means by which population demographics (age, comorbidity, socioeconomic status, sex and geographical location) and clinically relevant information (different variants, different vaccines) can be incorporated within the 22-compartment framework. Considering a probabilistic interpretation of the parameters allows the model’s predictions to reflect the current state of uncertainty about the model parameters and model states. We propose the use of a sparse Bayesian learning algorithm for parameter calibration and model selection. This methodology considers a combination of prescribed parameter prior distributions for parameters that are known to be essential to the modelled dynamics and automatic relevance determination priors for parameters whose relevance is questionable. This is useful as it helps prevent overfitting the available epidemiological data when calibrating the parameters of the proposed model. Population-level administrative health data will serve as partial observations of the model states. Ethics and dissemination Approved by Carleton University’s Research Ethics Board-B (clearance ID: 114596). Results will be made available through future publication.},
   additional_info = {, vol. 12, no. 3, art. no. e052681},
   bibtex_show = {true},
@@ -114,6 +121,7 @@
 }
 
 @article{bisaillon2022combined,
+  sortdate = {2022-03},
   abstract = {We report a Bayesian framework for concurrent selection of physics-based models and (modelling) error models. We investigate the use of colored noise to capture the mismatch between the predictions of calibrated models and observational data that cannot be explained by measurement error alone within the context of Bayesian estimation for stochastic ordinary differential equations. Proposed models are characterized by the average data-fit, a measure of how well a model fits the measurements, and the model complexity measured using the Kullback–Leibler divergence. The use of a more complex error models increases the average data-fit but also increases the complexity of the combined model, possibly over-fitting the data. Bayesian model selection is used to find the optimal physical model as well as the optimal error model. The optimal model is defined using the evidence, where the average data-fit is balanced by the complexity of the model. The effect of colored noise process is illustrated using a nonlinear aeroelastic oscillator representing a rigid NACA0012 airfoil undergoing limit cycle oscillations due to complex fluid–structure interactions. Several quasi-steady and unsteady aerodynamic models are proposed with colored noise or white noise for the model error. The use of colored noise improves the predictive capabilities of simpler models.},
   pdf = {https://www.osti.gov/servlets/purl/1834094},
   additional_info = {, vol. 522, art. no. 116418},
@@ -129,6 +137,7 @@
 }
 
 @article{sandhu2021nonlinear,
+  sortdate = {2021-02},
   abstract = {This paper addresses the issue of overfitting while calibrating unknown parameters of over-parameterized physics-based models with noisy and incomplete observations. A semi-analytical Bayesian framework of nonlinear sparse Bayesian learning (NSBL) is proposed to identify sparsity among model parameters during Bayesian inversion. NSBL offers significant advantages over machine learning algorithm of sparse Bayesian learning (SBL) for physics-based models, such as 1) the likelihood function or the posterior parameter distribution is not required to be Gaussian, and 2) prior parameter knowledge is incorporated into sparse learning (i.e. not all parameters are treated as questionable). NSBL employs the concept of automatic relevance determination (ARD) to facilitate sparsity among questionable parameters through parameterized prior distributions. The analytical tractability of NSBL is enabled by employing Gaussian ARD priors and by building a Gaussian mixture-model approximation of the posterior parameter distribution that excludes the contribution of ARD priors. Subsequently, type-II maximum likelihood is executed using Newton's method whereby the evidence and its gradient and Hessian information are computed in a semi-analytical fashion. We show numerically and analytically that SBL is a special case of NSBL for linear regression models. Subsequently, a linear regression example involving multimodality in both parameter posterior pdf and model evidence is considered to demonstrate the performance of NSBL in cases where SBL is inapplicable. Next, NSBL is applied to identify sparsity among the damping coefficients of a mass-spring-damper model of a shear building frame. These numerical studies demonstrate the robustness and efficiency of NSBL in alleviating overfitting during Bayesian inversion of nonlinear physics-based models.},
   pdf = {https://www.osti.gov/servlets/purl/1670717},
   additional_info = {, vol. 426, art. no. 109728},
@@ -145,6 +154,7 @@
 }
 
 @article{yuan2020fully,
+  sortdate = {2021-03},
   additional_info = {, vol. 34, no. 2, art. no. 04020117},
   bibtex_show = {true},
   abbr    = {J. Aerosp. Eng.},
@@ -159,6 +169,7 @@
 }
 
 @article{sandhu2017bayesian,
+  sortdate = {2017-06},
   additional_info = {, vol. 320, pp. 237–260},
   bibtex_show = {true},
   abbr     = {CMAME},
@@ -173,6 +184,7 @@
 }
 
 @article{sandhu2016bayesian,
+  sortdate = {2016-07},
   abstract = {A Bayesian model selection and parameter estimation algorithm is applied to investigate the influence of nonlinear and unsteady aerodynamic loads on the limit cycle oscillation (LCO) of a pitching airfoil in the transitional Reynolds number regime. At small angles of attack, laminar boundary layer trailing edge separation causes negative aerodynamic damping leading to the LCO. The fluid-structure interaction of the rigid, but elastically mounted, airfoil and nonlinear unsteady aerodynamics is represented by two coupled nonlinear stochastic ordinary differential equations containing uncertain parameters and model approximation errors. Several plausible aerodynamic models with increasing complexity are proposed to describe the aeroelastic system leading to LCO. The likelihood in the posterior parameter probability density function (pdf) is available semi-analytically using the extended Kalman filter for the state estimation of the coupled nonlinear structural and unsteady aerodynamic model. The posterior parameter pdf is sampled using a parallel and adaptive Markov Chain Monte Carlo (MCMC) algorithm. The posterior probability of each model is estimated using the Chib-Jeliazkov method that directly uses the posterior MCMC samples for evidence (marginal likelihood) computation. The Bayesian algorithm is validated through a numerical study and then applied to model the nonlinear unsteady aerodynamic loads using wind-tunnel test data at various Reynolds numbers.},
   additional_info = {, vol. 316, pp. 534–557},
   bibtex_show = {true},
@@ -187,6 +199,7 @@
 }
 
 @article{bisaillon2015bayesian,
+  sortdate = {2015-11},
   additional_info = {, vol. 82, no. 3, pp. 1061–1080},
   number = {3},
   bibtex_show = {true},
@@ -201,6 +214,7 @@
 }
 
 @article{sandhu2014bayesian,
+  sortdate = {2014-12},
   additional_info = {, vol. 282, pp. 161–183},
   bibtex_show = {true},
   abbr    = {CMAME},
@@ -214,6 +228,7 @@
 }
 
 @article{dabiran2023sparse,
+  sortdate = {2023-10},
   abstract = {Neural networks (NNs) are primarily developed within the frequentist statistical framework. Nevertheless, frequentist NNs lack the capability to provide uncertainties in the predictions, and hence their robustness can not be adequately assessed. Conversely, the Bayesian neural networks (BNNs) naturally offer predictive uncertainty by applying Bayes' theorem. However, their computational requirements pose significant challenges. Moreover, both frequentist NNs and BNNs suffer from overfitting issues when dealing with noisy and sparse data, which render their predictions unwieldy away from the available data space. To address both these problems simultaneously, we leverage insights from a hierarchical setting in which the parameter priors are conditional on hyperparameters to construct a BNN by applying a semi-analytical framework known as nonlinear sparse Bayesian learning (NSBL). We call our network sparse Bayesian neural network (SBNN) which aims to address the practical and computational issues associated with BNNs. Simultaneously, imposing a sparsity-inducing prior encourages the automatic pruning of redundant parameters based on the automatic relevance determination (ARD) concept. This process involves removing redundant parameters by optimally selecting the precision of the parameters prior probability density functions (pdfs), resulting in a tractable treatment for overfitting. To demonstrate the benefits of the SBNN algorithm, the study presents an illustrative regression problem and compares the results of a BNN using standard Bayesian inference, hierarchical Bayesian inference, and a BNN equipped with the proposed algorithm. Subsequently, we demonstrate the importance of considering the full parameter posterior by comparing the results with those obtained using the Laplace approximation with and without NSBL.},
   bibtex_show = {true},
   abbr    = {arXiv},
@@ -225,6 +240,7 @@
 }
 
 @article{dabiran2023exploring,
+  sortdate = {2023-10},
   abstract = {Sparse Bayesian learning (SBL) has been extensively utilized in data-driven modeling to combat the issue of overfitting. While SBL excels in linear-in-parameter models, its direct applicability is limited in models where observations possess nonlinear relationships with unknown parameters. Recently, a semi-analytical Bayesian framework known as nonlinear sparse Bayesian learning (NSBL) was introduced by the authors to induce sparsity among model parameters during the Bayesian inversion of nonlinear-in-parameter models. NSBL relies on optimally selecting the hyperparameters of sparsity-inducing Gaussian priors. It is inherently an approximate method since the uncertainty in the hyperparameter posterior is disregarded as we instead seek the maximum a posteriori (MAP) estimate of the hyperparameters (type-II MAP estimate). This paper aims to investigate the hierarchical structure that forms the basis of NSBL and validate its accuracy through a comparison with a one-level hierarchical Bayesian inference as a benchmark in the context of three numerical experiments: (i) a benchmark linear regression example with Gaussian prior and Gaussian likelihood, (ii) the same regression problem with a highly non-Gaussian prior, and (iii) an example of a dynamical system with a non-Gaussian prior and a highly non-Gaussian likelihood function, to explore the performance of the algorithm in these new settings. Through these numerical examples, it can be shown that NSBL is well-suited for physics-based models as it can be readily applied to models with non-Gaussian prior distributions and non-Gaussian likelihood functions. Moreover, we illustrate the accuracy of the NSBL algorithm as an approximation to the one-level hierarchical Bayesian inference and its ability to reduce the computational cost while adequately exploring the parameter posteriors.},
   bibtex_show = {true},
   abbr    = {arXiv},
@@ -236,6 +252,7 @@
 }
 
 @inproceedings{laurencechasen2026browser,
+  sortdate = {2026-12},
   note = {(to appear)},
   bibtex_show = {true},
   abbr      = {BigData},
@@ -247,6 +264,7 @@
 }
 
 @inproceedings{mir2025sensor,
+  sortdate = {2025-06},
   abstract = {Intelligent Transportation Systems (ITS) are at the forefront in advancing the way we interact and perceive with the transportation network. This revolution is fueled by the significant advancement in sensor perception technologies such as Radar, LiDAR and Video Imaging which are the most popular modalities for ITS. Real-time perception data from these sensors allows intelligent infrastructure side decision making to improve the energy, efficiency and safety at traffic intersections. As traffic departments across the United States are transitioning from traditional loop detectors / emulators and embracing newer technologies, they are often left with a dilemma in choosing a sensor technology for infrastructure-based perception which is reliable, inexpensive, easy to setup and has robust performance in varying weather conditions. However, choosing a sensor which checks all boxes is not straightforward as every sensor type has unique benefits and drawbacks. Radar is excellent at detecting long range vehicles and weather resistance but lacks high resolution. LiDAR is expensive and weather-sensitive, while cameras provide rich visual data at a low cost but are constrained by lighting and visibility. This study examines Radar, LiDAR and camera sensors capabilities to ascertain whether any of these qualifies as the "best" sensor for ITS perception. Through this evaluation, we hope to draw attention to the necessity of National Laboratory of the Rockies' (NLR) Infrastructure Perception and Control (IPC) framework which presents a multi-sensor track data fusion engine to assimilate multiple data streams in order to provide robust and reliable perception. While no single sensor can meet all the demands of ITS, a hybrid approach combining multiple sensor modalities like Radar, LiDAR and cameras, offers the most robust solution for enhancing the safety and efficiency in intelligent transportation systems.},
   pdf = {https://www.osti.gov/servlets/purl/2584008},
   slides = {https://www.osti.gov/servlets/purl/3013223},
@@ -263,6 +281,7 @@
 }
 
 @inproceedings{mir2024spatiotemporal,
+  sortdate = {2024-09},
   abstract = {Robust and accurate perception is important for modern intelligent transportation systems (ITS), which use sensors of various modalities for data fusion to create a digital twin of an intersection. Sensor calibration is an important process that creates a unified coordinate frame for the sensor output data so that it can be used for data fusion. Classical approaches for sensor calibration are time-consuming, require an overlapping field of view for feature matching, and are not feasible for ITS application as they cause disruptions in the flow of traffic. In this paper, we present a spatiotemporal automatic calibration approach to calibrate multiple infrastructure lidar, radar, and cameras installed at a traffic intersection. The approach uses global navigation satellite system (GNSS) positioning information shared by connected vehicles, and when the vehicle is detected by the sensor, we match the sensor detections with the GNSS coordinates. The proposed algorithm is evaluated with a real-world dataset utilizing detections from two radars, cameras, and lidars with a test vehicle instrumented with a post-processing kinematic (PPK)-corrected GNSS driving past the sensors installed at a four-way traffic intersection. The experimental results show that the proposed automatic calibration approach can achieve the transformation with a root mean squared error of less than 0.5 for radar and lidar and less than 2 for camera detections. The ability to rapidly calibrate sensors not only benefits initial installations, but can also be used for system health monitoring, while utilizing available connected vehicle data to test the real-time sensor fidelity and operational status.},
   additional_info = {, pp. 28–33},
   bibtex_show = {true},
@@ -278,6 +297,7 @@
 }
 
 @inproceedings{young2022concept,
+  sortdate = {2022-08},
   abstract = {This paper puts forth a system architecture for an infrastructure-based cooperative perception (CP) fusion engine, to provide a complete state-space digital representation, with measurable accuracy, to support a wide-range of applications. The architecture includes the inputs, functional flow, data standardization recommendations, outputs and supported applications. The CP engine addresses critical needs with respect to accelerating the benefits of automation through intelligent roadway infrastructure (IRI), that complements and accelerates connected and automated vehicle (CAV) technology. that the CP acquires and fuses information from sensors (radar, LiDAR, and cameras), and CAVs to intelligently perceive roadway traffic states of all moving objects, create a complete three-dimensional digital representation of that state-space, and communicate it to downstream application such as intelligent signal control, safety and energy applications, and cooperate driving applications for CAVs as examples. The IRI approach, as opposed to a vehicle centric approach, is found to be more scalable in that it can deployed to the roughly 300,000 signalized intersections more readily than the over 300 million vehicles in the US, and accrues early-stage benefits equitable to all roadway users addressing safety, equity, fuel efficiency, and GHG reduction.},
   additional_info = {, pp. 93–104},
   bibtex_show = {true},
@@ -291,6 +311,7 @@
 }
 
 @inproceedings{sandhu2018global,
+  sortdate = {2018-09},
   additional_info = {, Paper 0037},
   bibtex_show = {true},
   abbr      = {ICAS},
@@ -302,6 +323,7 @@
 }
 
 @inproceedings{yuan2016methodology,
+  sortdate = {2016-01},
   additional_info = {, AIAA Paper 2016-1550},
   bibtex_show = {true},
   abbr      = {AIAA},
@@ -313,6 +335,7 @@
 }
 
 @inproceedings{bisaillon2013model,
+  sortdate = {2013-04},
   additional_info = {, AIAA Paper 2013-1939},
   bibtex_show = {true},
   abbr      = {AIAA},
@@ -324,6 +347,7 @@
 }
 
 @inproceedings{sandhu2013model,
+  sortdate = {2013-04},
   additional_info = {, AIAA Paper 2013-1938},
   bibtex_show = {true},
   abbr      = {AIAA},
@@ -335,6 +359,7 @@
 }
 
 @misc{sandhu2026foilpolars,
+  sortdate = {2026-08},
   abstract = {In this work, the authors present a detailed characterization of the material and device properties of GaAs materials grown on optical-grade poly-Ge substrates. Although the minority-carrier lifetime of the starting optical-grade polycrystalline Ge substrate is about a factor of 8 less than that measured in single-crystal electronic-grade Ge, the minority carrier lifetime in GaAs-AlGaAs double-hetero (DH) structures grown on these two substrates were about comparable. C-V measurements on poly-GaAs psup +n junctions indicate negligible role of grain-boundaries in majority-carrier trapping and also that no compensating deep levels were introduced into the n-GaAs active layers from the optical-grade substrates. The polycrystalline GaAs psup +-n junctions were evaluated by dark In I-V measurements and the authors observed that there is a considerable variation of the saturation dark current density (within a factor of ten) of diodes located in various grains. The performance of the poly psup +n GaAs cells is improved by the introduction of an undoped spacer in the psup +-n junction. Diode I-V data of psup +-n GaAs junctions, grown with this spacer, show a factor of near 100 reduction in diode saturation dark-current density. The reduction in dark current is believed to be associated with the reduction of tunneling currents in the depletion-layer of the psup +-n junction in polycrystalline materials. Since the series resistance of the lightly-doped substrate is presently limiting the efficiency of large-area cells, efforts are underway to develop GaAs solar cells on more heavily-doped poly-Ge substrates.},
   code = {https://github.com/NatLabRockies/FoilPolars},
   additional_info = {Computer software, National Laboratory of the Rockies},
@@ -348,6 +373,7 @@
 }
 
 @misc{sandhu2026hybrid,
+  sortdate = {2026-03},
   abstract = {Spent fuel and vitrified high level radioactive waste (HLW) will be stored before disposal in dry environment inside transport casks. The paper describes the cask design principles and the design safety assessment requirements derived from the transport regulations and interim storage site licensing. The safety requirements for shipping casks are world-wide based on the IAEA-Regulations for the Safe Transport of Radioactive Material. A unique requirement of the regulations for ``Type B`` packages is that a sequence of mechanical and thermal tests has to be carried out (or to be assessed) to demonstrate the package`s ability to withstand severe accident conditions.},
   code = {https://github.com/NatLabRockies/Hybrid-BPR},
   additional_info = {Computer software, National Laboratory of the Rockies},
@@ -361,6 +387,7 @@
 }
 
 @misc{sandhu2026ipcfusion,
+  sortdate = {2026-01},
   abstract = {As part of the National Laboratory of the Rockies' (NLR's) Infrastructure Perception and Control Laboratory, the IPC-Fusion toolkit provides a probabilistic, scalable, multi-sensor fusion framework that integrates (late-stage fusion) heterogeneous object detection data from traffic sensors to enable robust, real-time tracking of roadway occupants. The algorithmic design of the toolkit is motivated by the need for creating a digital twin of traffic at the edge in a scalable and affordable manner. The software operates by combining object-level measurements (such as position and velocity) from a suite of sensors (such as radar, lidar, camera) using Kalman filtering and probabilistic data association techniques to overcome individual sensor limitations and achieve superior tracking performance in complex traffic zones. The framework addresses key challenges including heterogeneous measurement uncertainties, asynchronous data streams, varying spatiotemporal data resolutions, robust data association, and adaptive object lifecycle management. Validated on real-world traffic intersection data including vehicles and pedestrians, IPC-Fusion demonstrates enhanced tracking reliability across scenarios involving occlusions, sensor failures, and varying traffic densities, supporting the broader IPC initiative's goal of transforming transportation infrastructure through advanced perception capabilities for intelligent transportation systems, traffic safety applications, and autonomous vehicle support.},
   additional_info = {Computer software, National Laboratory of the Rockies},
   bibtex_show = {true},
@@ -373,6 +400,7 @@
 }
 
 @misc{sandhu2025multisensor,
+  sortdate = {2025-00},
   additional_info = {Data set, NLR Data Catalog},
   bibtex_show = {true},
   abbr         = {Data},
@@ -384,6 +412,7 @@
 }
 
 @misc{sandhu2021ssrs,
+  sortdate = {2021-09},
   abstract = {SSRS (Stochastic Soaring Raptor Simulator) is a generalizable, probabilistic, and predictive tool for wind energy developers, ecologists, wildlife managers and industry consultants to estimate the potential for soaring raptors to interact with operating wind turbines, without the need for site-specific data collection. Rapid expansion of wind energy development across the world has exposed the risk of turbine collisions for birds and bats. The risk to obligate soaring raptors such as golden eagles is of particular concern due to their small population and influence on ecological balance. Golden eagles rely heavily on updrafts to subsidize their flight, putting them in direct conflict with operational wind turbines that utilize the same wind resource. Understanding the behavior of soaring raptors with varying atmospheric conditions is crucial for predicting and mitigating the risk of turbine collision. This software contains a predictive movement model that simulates individual flight paths of golden eagles during updraft-subsidized long-distance flight, including migration. For a given set of atmospheric conditions, the model simulates thousands of eagles at turbine-scale spatial resolution (50m) to produce a relative presence density map. The simulated eagles rely on updrafts to pursue uninterrupted directional flight with minimal energy expenditure, following fluid-flow principles. The simulator includes a stochastic model of eagle behavior and a systematic method of accounting for spatiotemporal variations in atmospheric conditions. This framework only requires publicly available atmospheric data to estimate orographic and thermal updrafts, ensuring general usability.},
   code = {https://github.com/NatLabRockies/SSRS},
   additional_info = {Computer software, National Laboratory of the Rockies},
@@ -397,6 +426,7 @@
 }
 
 @phdthesis{sandhu2020thesis,
+  sortdate = {2020-00},
   bibtex_show = {true},
   abbr   = {Ph.D. thesis},
   title  = {Model Comparison and Sparse Learning of Nonlinear Physics-Based Models Using Bayesian Inference},
@@ -407,6 +437,7 @@
 }
 
 @mastersthesis{sandhu2013thesis,
+  sortdate = {2013-00},
   bibtex_show = {true},
   abbr   = {M.A.Sc. thesis},
   title  = {Bayesian model selection and parameter estimation for a nonlinear fluid-structure interaction problem},
